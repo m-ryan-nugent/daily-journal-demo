@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Journal</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Daily Journal</h1>
+    <button id="theme-toggle" title="Toggle theme">Light</button>
+  </header>
+
+  <main>
+    <section id="write">
+      <textarea id="entry-input" placeholder="Write your journal entry..." rows="6"></textarea>
+      <button id="save-btn">Save Entry</button>
+    </section>
+
+    <section id="entries">
+      <h2>Past Entries</h2>
+      <div id="entries-list"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
