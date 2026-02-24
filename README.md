@@ -12,22 +12,18 @@ A minimal daily journal web application built with Flask and SQLite.
 ## Requirements
 
 - Python 3.10+
-- Flask 3.0+
+- [uv](https://docs.astral.sh/uv/) - Fast Python package installer and resolver
 
 ## Installation
 
 1. Clone or download this project
-2. Create a virtual environment:
+2. Install dependencies using `uv`:
    ```bash
-   python3 -m venv .venv
+   uv sync
    ```
 3. Activate the virtual environment:
    ```bash
    source .venv/bin/activate
-   ```
-4. Install dependencies:
-   ```bash
-   pip install flask
    ```
 
 ## Usage
